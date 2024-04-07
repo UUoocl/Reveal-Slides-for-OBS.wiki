@@ -1,4 +1,4 @@
-#Transparent Slides
+# Transparent Slides
 
 To make the slide background transparent, modify the theme file. 
 Open the theme file which can be found in the /dist/theme folder
