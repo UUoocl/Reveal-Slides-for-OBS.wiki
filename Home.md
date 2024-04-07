@@ -14,5 +14,6 @@ participant CiF as CurrentSlide iFrame
     Slides->>Slides: next method API
     Slides->>-Slides: Slide Changed Event
     Slides->>CiF: SpeakerView update ws
+    CiF->>speakerView: update speaker view notes ws
     Slides->>AdvSceneSwitcher: AdvSceneSwitcher trigger ws
 ```
