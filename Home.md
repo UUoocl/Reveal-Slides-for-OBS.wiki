@@ -7,13 +7,13 @@ Sequence describing how the Slides and SpeakerView communicate.
 ```mermaid
 sequenceDiagram
      
-speakerView->>+CiF: n key pressed
+speakerView->>+CiF: n key pressed postMessage
 participant CiF as CurrentSlide iFrame
-    CiF->>+Slides: 'next' ws
-    Slides->>AdvSceneSwitcher: 'next' ws  
+    CiF->>+Slides: 'next' webSocket
+    Slides->>AdvSceneSwitcher: 'next' webSocket  
     Slides->>Slides: next method API
     Slides->>-Slides: Slide Changed Event
-    Slides->>CiF: SpeakerView update ws
-    CiF->>speakerView: update speaker view notes ws
-    Slides->>AdvSceneSwitcher: AdvSceneSwitcher trigger ws
+    Slides->>CiF: SpeakerView update webSocket
+    CiF->>speakerView: update speaker view notes webSocket
+    Slides->>AdvSceneSwitcher: AdvSceneSwitcher trigger webSocket
 ```
